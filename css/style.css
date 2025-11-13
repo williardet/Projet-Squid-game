@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: linear-gradient(90deg,#000 0 40%,rgba(0,0,0,0.1)),url("../Images/img.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 100vh;
+}
+a{
+    text-decoration: 0;
+}
+.logo{
+    width: 24%;
+    height: max-content;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10%;
+    align-items: center;
+
+}
+header ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+header li a{
+    text-transform: uppercase;
+    color: white;
+    font-size: 16px;
+    margin: 0 10px;
+    transition: 0.1s;
+}
+header li a:hover{
+    letter-spacing: 1px;
+    border-bottom: 3px solid #e83c80;
+}
+#acceuil, #video{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    line-height: normal;
+    padding-left: 5%;
+    height: calc(100vh - 80px);
+}
+#acceuil{
+    width: 50%;
+}
+#acceuil h1{
+    color: white;
+    font-size: 40px;
+    margin-bottom: -5px;
+}
+#acceuil p{
+    color: #ccc;
+    font-size: 18px;
+    text-align: justify;
+    margin: 10px 0;
+    width: fit-content;
+}
+#acceuil a{
+    font-size: 16px;
+    color: #e83c80;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid #e83c80;
+    width: max-content;
+    transition: 0.05s;
+    cursor: pointer;
+}
+#acceuil a:hover{
+    background-color: #e83c80;
+    color: white;
+}
+#video{
+    padding: 0;
+    align-items: center;
+}
+#video h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    color: white;
+}
+#video video{
+    width: 60%;
+    border: 1px solid white;
+}
+
+/*responsive*/
+@media (max-width:850px){
+    body{
+        background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("../Images/img.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+    header{
+        padding: 15px;
+    }
+    header .logo img{
+        width: 200px;
+    }
+    header .menu{
+        display: none;
+    }
+    #acceuil{
+        width: 80%;
+        padding: 0;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #acceuil h1{
+        font-size: 30px;
+    }
+    #acceuil p{
+        font-size: 14px;
+    }
+    #acceuil a{
+        font-size: 12px;
+    }
+
+    /*responsive menu*/
+
+    .menu-toggle{
+        top: 0;
+        left: 0;
+        height: 50px;
+        width: 50px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        z-index: 2;
+    }
+    .menu-toggle::before{
+        content: '';
+        position: absolute;
+        transform: translateY(-10px);
+        box-shadow: 0 10px 0 #e83c80;
+        background-color: #e83c80;
+        height: 2px;
+        width: 28px;
+    }
+    .menu-toggle::after{
+        content: '';
+        position: absolute;
+        transform: translateY(10px);
+        background-color: #e83c80;
+        height: 2px;
+        width: 28px;
+        transition: 0.5s;
+    }
+    .menu-toggle.active::before{
+        box-shadow: 0 0 0 #e83c80;
+        transform: translateY(0) rotate(45deg);
+    }
+    .menu-toggle.active::after{
+        box-shadow: 0 0 0 #e83c80;
+        transform: translateY(0) rotate(-45deg);
+    }
+    header .menu.responsive{
+        display: flex;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.1);
+        backdrop-filter: blur(15px);
+        flex-direction: column;
+        justify-content: CENTER;
+        align-items: CENTER;
+        z-index: 1;
+    }
+    header .menu li{
+        padding: 25px;
+    }
+}
