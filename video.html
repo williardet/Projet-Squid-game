@@ -1,33 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>T-Squid-Game</title>
-    <link rel="icon" href="images/game.png" type="image/png">
+    <title>Squid Game - Bande Annonce</title>
+    <link rel="icon" href="Images/game.png" type="image/png">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <div class="conteneur">
-        <!--header-->
-        <header>
-            <div class="logo">
-                <a href="index.html"><img src="Images/logo.png" alt=""></a>
-            </div>
-            <div class="menu-toggle"></div>
-            <ul class="menu">
-                <li><a href="index.html">Acceuil</a></li>
-                <li><a href="#">épisodes</a></li>
-                <li><a href="#">Jeux</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </header>
-        <!--acceuil-->
-        <section id="video">
-            <h1>Bande Annonce</h1>
-            <video src="Images/video.mp4"  autoplay loop muted controls></video>
-        </section>
+
+<body class="body-video">
+    <a href="index.html" class="back-link">← Retour au site</a>
+
+    <div class="video-container">
+        <h1 class="video-title">Squid Game Season 2 - Bande Annonce Officielle</h1>
+        <div class="video-wrapper">
+            <video controls poster="Images/img.jpg">
+                <source src="Images/video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos HTML5.
+            </video>
+        </div>
     </div>
-    <script src="script/script.js"></script>
 </body>
+
 </html>

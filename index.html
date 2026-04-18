@@ -1,37 +1,217 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>T-Squid-Game</title>
-    <link rel="icon" href="images/game.png" type="image/png">
+    <title>Squid Game - Offre</title>
+    <link rel="icon" href="Images/game.png" type="image/png">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <div class="conteneur">
-        <!--header-->
-        <header>
-            <div class="logo">
-                <a href="index.html"><img src="Images/logo.png" alt=""></a>
-            </div>
-            <div class="menu-toggle"></div>
-            <ul class="menu">
-                <li><a href="index.html">Acceuil</a></li>
-                <li><a href="#">épisodes</a></li>
-                <li><a href="#">Jeux</a></li>
-                <li><a href="#">Contact</a></li>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="logo">
+            <a href="#home"><img src="Images/logo.png" alt="Squid Game Logo"></a>
+        </div>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#home" class="nav-link" data-section="0">Accueil</a></li>
+                <li><a href="#saisons" class="nav-link" data-section="1">Saisons</a></li>
+                <li><a href="#games" class="nav-link" data-section="2">Jeux</a></li>
+                <li><a href="#contact" class="nav-link" data-section="3">Contact</a></li>
+                <li><a href="mentions-legales.html" class="nav-link" style="color: #e83c80;">Mentions Légales</a></li>
             </ul>
-        </header>
-        <!--acceuil-->
-        <section id="acceuil">
-            <h1>Saison 2</h1>
-            <p>Squid Game (hangeul : 오징어게임 ; RR : Ojing-eo Geim), ou 
-                Le Jeu du calmar au Québec,est une série télévisée dramatique 
-                de survie sud-coréenne de 9 épisodes, créée par Hwang Dong-hyeok 
-                et diffusée dans le monde entier le 17 septembre 2021 sur Netflix1.</p>
-            <a href="video.html">Bande Annonce</a>
+        </nav>
+    </header>
+
+    <!-- Conteneur de sections en scroll horizontal -->
+    <main class="sections-container">
+
+        <!-- SECTION 1: ACCUEIL -->
+        <section class="section section-1" id="home">
+            <div class="section-content home-content">
+                <div class="home-text">
+                    <h1>Squid Game</h1>
+                    <p>Squid Game est une série où des personnes lourdement endettées sont recrutées pour participer à
+                        des jeux pour enfants, mais chaque défaite est mortelle. Le gagnant remporte une énorme somme
+                        d'argent, tandis que l'histoire dénonce les inégalités sociales, la violence du système
+                        économique et la lutte pour la survie.</p>
+                    <a href="video.html" class="btn-primary">Regarder la bande annonce</a>
+                </div>
+                <div class="home-image">
+                    <img src="https://images.radio-canada.ca/v1/ici-premiere/16x9/le-jeu-du-calmar-squid-game-netflix.jpg"
+                        alt="Squid Game">
+                </div>
+            </div>
         </section>
+
+        <!-- SECTION 2: saisons -->
+        <section class="section section-2" id="saisons">
+            <div class="section-content">
+                <h2>Saison</h2>
+                <div class="saisons-grid">
+                    <!-- saison 1 -->
+                    <div class="saison-card">
+                        <div class="saison-image">
+                            <img src="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2F4%2Fgracenote%2F4357cc7072d2a00af8582bb4f1f7b499.jpg"
+                                alt="saison 1">
+                        </div>
+                        <div class="saison-info">
+                            <h3>Saison 1 - Le Jeu Commence</h3>
+                            <p>Des centaines de personnes endettées acceptent de participer à une série de jeux pour
+                                enfants… mais chaque défaite signifie la mort. Gi‑hun découvre l’horreur du système et
+                                tente de survivre.</p>
+                        </div>
+                    </div>
+
+                    <!-- saison 2 -->
+                    <div class="saison-card">
+                        <div class="saison-image">
+                            <img src="https://i.pinimg.com/originals/2c/26/c4/2c26c466918d55e281f0f5d1ed7b97d2.jpg"
+                                alt="saison 2">
+                        </div>
+                        <div class="saison-info">
+                            <h3>Saison 2 - Retour dans l’Arène</h3>
+                            <p>Les jeux reprennent avec de nouvelles épreuves encore plus stratégiques. Gi‑hun, marqué
+                                par son passé, décide de revenir pour comprendre la vérité et affronter ceux qui
+                                dirigent la compétition.</p>
+                        </div>
+                    </div>
+
+                    <!-- saison 3 -->
+                    <div class="saison-card">
+                        <div class="saison-image">
+                            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTJFiu8zjOsxZrEZpELtn4eMK6tY-mKuOcEQ4t5tlCEjcpcdtgSW4fRs_12Ms6oVS9XaXjtOWSqQQgEtexAOl3vTbh6p205hcs4JeTxVncl88WUvnfCQx9vMqGPl-Deiia9AQUVx-Wncll5tKNbkuAk0u8OoCy9-lHy0cNbGyl71sJwIHVx2LndDjJnENm/s1280/squid-game-saison-3.jpg"
+                                alt="saison 3">
+                        </div>
+                        <div class="saison-info">
+                            <h3>Saison 3 - La Révélation Finale</h3>
+                            <p>Les derniers secrets du jeu sont dévoilés. Les alliances se brisent, les enjeux montent,
+                                et Gi‑hun se rapproche enfin des responsables, dans une saison centrée sur la
+                                confrontation et la conclusion du cycle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: JEUX -->
+        <section class="section section-3" id="games">
+            <div class="section-content">
+                <h2>Jeux Disponibles</h2>
+                <div class="games-grid">
+                    <!-- Game 1 -->
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://play-lh.googleusercontent.com/WAxAmWKcwbII55nut9Fm8wjsyMY3YAUTYlHutcSvGqUaMCN6PTX-e9B6yDZwAYoJXDuijMMOPZW8tWDwiXOQGA=w5120-h2880-rw"
+                                alt="Squid Game : Déchaînés">
+                        </div>
+                        <div class="game-info">
+                            <h3>Squid Game : Déchaînés</h3>
+                            <p>AUCUN ABONNEMENT À NETFLIX REQUIS.
+                                Oserez-vous essayer Un, deux, trois soleil, Dalgona et bien d'autres jeux ?
+
+                                Parfois, vous gagnez. Parfois, vous mourez. Utilisez talent et instinct pour survivre à
+                                des compétitions sadiques dans ce jeu d'action multi inspiré de la série à succès.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.netflix.NGP.ProjectKraken&hl=fr"
+                                class="btn-secondary" target="_blank">Installer</a>
+                        </div>
+                    </div>
+
+                    <!-- Game 2 -->
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://play-lh.googleusercontent.com/k6qKwhSUzODpRt_CGCM5I0Aw1GiOM6o7xMJcEtvy2n1fDdyGGF9d0k8HJDt1C6tjkDD0HzLsQNUzOmRv9eU=w5120-h2880-rw"
+                                alt="Squid Challenge 3 Jeu en ligne">
+                        </div>
+                        <div class="game-info">
+                            <h3>Squid Challenge 3 Jeu en ligne</h3>
+                            <p>Teste tes compétences dans des missions de survie Squid passionnantes
+                                Plonge dans trois mini-jeux Squid où chaque mouvement compte. Seuls les joueurs les plus
+                                rapides et précis réussiront. Tu es le joueur numéro 456.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.MineGame.SquidChallenge3in1&hl=fr"
+                                class="btn-secondary" target="_blank">Installer</a>
+                        </div>
+                    </div>
+
+                    <!-- Game 3 -->
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://geometry-games.io/data/image/game/squid-game-roblox/squid-game-roblox.png" alt="Squid Game : Roblox">
+                        </div>
+                        <div class="game-info">
+                            <h3>Squid Game : Roblox</h3>
+                            <p>Squid Game : Roblox est un mini-jeu populaire inspiré de la série à succès de Netflix,
+                                Squid Game. Il recrée les jeux dangereux de l'enfance dans un format multijoueur amusant
+                                et sécurisé . Les joueurs s'affrontent dans une série d'épreuves éliminatoires : la
+                                moindre erreur est fatale. Seul le dernier survivant remporte la partie.</p>
+                            <a href="https://geometry-games.io/squid-game-roblox" class="btn-secondary"
+                                target="_blank">Jouer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: CONTACT -->
+        <section class="section section-4" id="contact">
+            <div class="section-content contact-content">
+                <h2>Contactez-nous</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> contact@squidgame.netflix</p>
+                    <p><strong>Téléphone:</strong> +33 1 234 567 890</p>
+                    <p><strong>Adresse:</strong> 123 Entertainment Ave, Seoul, South Korea</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Navigation Arrows -->
+    <div class="navigation-arrows">
+        <button class="arrow arrow-left" id="arrowLeft">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <button class="arrow arrow-right" id="arrowRight">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
     </div>
+
+    <!-- Indicators -->
+    <div class="section-indicators">
+        <span class="indicator active" data-section="0"></span>
+        <span class="indicator" data-section="1"></span>
+        <span class="indicator" data-section="2"></span>
+        <span class="indicator" data-section="3"></span>
+    </div>
+
+    <!-- Notification personnalisée -->
+    <div id="custom-notification" class="notification"></div>
+
     <script src="script/script.js"></script>
 </body>
+
 </html>
